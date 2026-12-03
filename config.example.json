@@ -1,0 +1,30 @@
+{
+  "Proxies": [
+    {
+      "Id": "proxy-sample-1",
+      "Name": "Sample SOCKS5 Proxy (Replace with yours)",
+      "Protocol": "socks5",
+      "Host": "127.0.0.1",
+      "Port": 10808,
+      "Username": "",
+      "Password": ""
+    }
+  ],
+  "Profiles": [
+    {
+      "Id": "profile-sample-1",
+      "Name": "Work Account 1",
+      "Group": "Work",
+      "Note": "Isolated Edge profile",
+      "ProxyId": "",
+      "ProfileDir": "IsolatedProfiles\\work-1",
+      "StartupUrl": "https://www.bing.com",
+      "SortOrder": 0
+    }
+  ],
+  "Bookmarks": [],
+  "Settings": {
+    "SidebarWidth": 240,
+    "Theme": "dark"
+  }
+}

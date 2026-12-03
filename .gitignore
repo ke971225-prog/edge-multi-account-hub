@@ -1,0 +1,7 @@
+EdgeHub.exe
+config.json
+IsolatedProfiles/
+self-test.log
+*.user
+*.suo
+.vs/
